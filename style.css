@@ -1,0 +1,235 @@
+body{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            
+            
+        }
+
+        .container{
+            background-color: black;
+            width: 350px;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0px 4px 10px rgba(0, 0,0,0.1);
+            position: relative;
+        }
+
+
+        .header{
+            padding: 5px;
+            display: flex;
+            font-size: 12px;
+            flex-direction: column;
+            font-weight: bold;
+        }
+
+        .Phone-icon,.icon{
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+
+        .wifi-battery {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .camera-add{
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+
+
+        /*====Search Bar ========*/
+        .search-bar{
+            position: relative;
+            padding: 5px;
+            background-color: #1c1c1c;
+            border-bottom: 1px solid #333;
+            border-radius: 10px;
+        }
+
+        .search-bar i{
+            position: absolute;
+            top: 50%;
+            left: 18px;
+            transform: translateY(-50%);
+            color: #777;
+            font-size: 13px;
+            pointer-events: none;
+        }
+
+        .search-bar input{
+            width: 86%;
+            padding: 8px 10px 8px 38px;
+            background-color: #2a2a2a;
+            border-radius: 8px;
+            color: white;
+            border: none;
+            font-size: 14px;
+        }
+       
+        .search-bar input::placeholder {
+            color: #777;
+        }
+
+        .search-bar input:focus {
+            outline: none;
+            background-color: #333;
+        }
+
+        /*=====Tabs======*/
+
+        .tabs{
+            display: flex;
+            gap: 10px;
+            padding:15px 5px;
+        }
+
+        .tab{
+            background-color: #2a2a2a;
+            padding: 6px 12px;
+            border-radius: 15px;
+            cursor: pointer;
+            font-size: 14px;
+            white-space: nowrap;
+        }
+
+        .archived{
+            color: #747272;
+            padding: 5px 5px;
+            font-size: 13px;
+        }
+
+         /* ===== Chat List ===== */
+        .chat-list{
+            padding: 5px;
+            margin-bottom:10px;
+        }
+
+
+
+        .chat-item{
+            display:flex;
+            justify-content: space-between;
+            padding:10px 5px;
+            border-bottom: 1px solid #1e1e1e;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .chat-item:hover{
+            background-color: #1a1a1a;
+        }
+
+        .chat-left{
+            display: flex;
+            align-items: center;
+        }
+        
+        .chat-item img{
+            width:50px;
+            height:50px;
+            border-radius: 50%;
+            margin-right: 10px;
+            object-fit: cover;
+        }
+        .chat-info{
+            display: flex;
+            flex-direction: column;
+        }
+
+        .chat-name{
+            font-weight: bold;
+            font-size: 16px;
+            margin-bottom: 2px;
+        }
+
+        .chat-message{
+            font-size: 14px;
+            color:#aaa;
+        }
+
+        .chat-time {
+            position: absolute;
+            margin-top:8px;
+            font-size: 12px;
+            color:#888;
+            display: flex;
+            flex-direction: column;
+            margin-left: 85%;
+
+        }
+        
+        .green-dot{
+            display: flex;
+            margin:3px 0 0 35px;
+            border:1px solid rgb(15, 196, 15);
+            border-radius: 50%;
+            width:9px;
+            height: 9px;
+            font-weight: 600;
+            background-color: rgb(8, 126, 8);
+            color:rgb(58, 58, 58);
+            font-size: 10px;
+            align-items: center;
+            padding-left: 1px;
+        }
+
+        .blue-ticks{
+            color: #00aaff;
+            font-size:13px;
+            margin-right:4px;
+        }
+
+        .encryption-text{
+            font-size: 12px;
+            color:#888;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        .encryption-text span{
+            color: rgb(2, 170, 2);
+        }
+        /*====Bottom Bar=====*/
+        footer div{
+            text-align: center;
+            font-size: 12px;
+            color:#aaa;
+        }
+
+        .bottom-bar{
+            position: absolute;
+            bottom:0;
+            left:0;
+            width: 100%;
+            background-color: #2a2a2a;
+            border-top: 1px solid #333;
+            display: flex;
+            justify-content: space-evenly;
+            padding:3px 0;
+            align-items: center;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+            box-sizing: border-box;
+        }
+
+        .footer{
+            display: flex;
+            flex-direction: column;
+            gap:3px;
+            font-size: 12px;
+            color:#777;
+            align-items: center;
+        }
